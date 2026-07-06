@@ -1,0 +1,4492 @@
+{
+  "junctions": [
+    {
+      "id": 1,
+      "cords": {
+        "x": 242,
+        "y": 52
+      },
+      "connected_nodes": [
+        {
+          "connection": 2,
+          "distance": 6,
+          "width": 5
+        },
+        {
+          "connection": 8,
+          "distance": 20,
+          "width": 6
+        },
+        {
+          "connection": 3,
+          "distance": 30,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "cords": {
+        "x": 237,
+        "y": 56
+      },
+      "connected_nodes": [
+        {
+          "connection": 1,
+          "distance": 6,
+          "width": 3
+        },
+        {
+          "connection": 8,
+          "distance": 15,
+          "width": 5
+        },
+        {
+          "connection": 3,
+          "distance": 24,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "cords": {
+        "x": 213,
+        "y": 60
+      },
+      "connected_nodes": [
+        {
+          "connection": 9,
+          "distance": 17,
+          "width": 6
+        },
+        {
+          "connection": 12,
+          "distance": 21,
+          "width": 4
+        },
+        {
+          "connection": 13,
+          "distance": 23,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "cords": {
+        "x": 283,
+        "y": 64
+      },
+      "connected_nodes": [
+        {
+          "connection": 6,
+          "distance": 6,
+          "width": 6
+        },
+        {
+          "connection": 16,
+          "distance": 29,
+          "width": 5
+        },
+        {
+          "connection": 17,
+          "distance": 38,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "cords": {
+        "x": 346,
+        "y": 63
+      },
+      "connected_nodes": [
+        {
+          "connection": 7,
+          "distance": 25,
+          "width": 5
+        },
+        {
+          "connection": 11,
+          "distance": 29,
+          "width": 3
+        },
+        {
+          "connection": 10,
+          "distance": 32,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "cords": {
+        "x": 287,
+        "y": 68
+      },
+      "connected_nodes": [
+        {
+          "connection": 4,
+          "distance": 6,
+          "width": 5
+        },
+        {
+          "connection": 16,
+          "distance": 24,
+          "width": 5
+        },
+        {
+          "connection": 15,
+          "distance": 32,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "cords": {
+        "x": 370,
+        "y": 68
+      },
+      "connected_nodes": [
+        {
+          "connection": 5,
+          "distance": 25,
+          "width": 3
+        },
+        {
+          "connection": 21,
+          "distance": 41,
+          "width": 6
+        },
+        {
+          "connection": 24,
+          "distance": 48,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "cords": {
+        "x": 236,
+        "y": 71
+      },
+      "connected_nodes": [
+        {
+          "connection": 2,
+          "distance": 15,
+          "width": 4
+        },
+        {
+          "connection": 13,
+          "distance": 16,
+          "width": 3
+        },
+        {
+          "connection": 1,
+          "distance": 20,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "cords": {
+        "x": 209,
+        "y": 77
+      },
+      "connected_nodes": [
+        {
+          "connection": 12,
+          "distance": 6,
+          "width": 3
+        },
+        {
+          "connection": 14,
+          "distance": 9,
+          "width": 3
+        },
+        {
+          "connection": 13,
+          "distance": 15,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "cords": {
+        "x": 319,
+        "y": 80
+      },
+      "connected_nodes": [
+        {
+          "connection": 11,
+          "distance": 4,
+          "width": 6
+        },
+        {
+          "connection": 15,
+          "distance": 9,
+          "width": 5
+        },
+        {
+          "connection": 18,
+          "distance": 17,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "cords": {
+        "x": 323,
+        "y": 80
+      },
+      "connected_nodes": [
+        {
+          "connection": 10,
+          "distance": 4,
+          "width": 3
+        },
+        {
+          "connection": 15,
+          "distance": 12,
+          "width": 4
+        },
+        {
+          "connection": 18,
+          "distance": 18,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "cords": {
+        "x": 213,
+        "y": 81
+      },
+      "connected_nodes": [
+        {
+          "connection": 14,
+          "distance": 5,
+          "width": 3
+        },
+        {
+          "connection": 9,
+          "distance": 6,
+          "width": 3
+        },
+        {
+          "connection": 13,
+          "distance": 10,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "cords": {
+        "x": 223,
+        "y": 81
+      },
+      "connected_nodes": [
+        {
+          "connection": 12,
+          "distance": 10,
+          "width": 3
+        },
+        {
+          "connection": 14,
+          "distance": 12,
+          "width": 3
+        },
+        {
+          "connection": 9,
+          "distance": 15,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "cords": {
+        "x": 212,
+        "y": 86
+      },
+      "connected_nodes": [
+        {
+          "connection": 12,
+          "distance": 5,
+          "width": 6
+        },
+        {
+          "connection": 9,
+          "distance": 9,
+          "width": 5
+        },
+        {
+          "connection": 13,
+          "distance": 12,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "cords": {
+        "x": 313,
+        "y": 87
+      },
+      "connected_nodes": [
+        {
+          "connection": 10,
+          "distance": 9,
+          "width": 3
+        },
+        {
+          "connection": 18,
+          "distance": 10,
+          "width": 4
+        },
+        {
+          "connection": 11,
+          "distance": 12,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "cords": {
+        "x": 290,
+        "y": 92
+      },
+      "connected_nodes": [
+        {
+          "connection": 15,
+          "distance": 24,
+          "width": 6
+        },
+        {
+          "connection": 6,
+          "distance": 24,
+          "width": 5
+        },
+        {
+          "connection": 18,
+          "distance": 26,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "cords": {
+        "x": 259,
+        "y": 93
+      },
+      "connected_nodes": [
+        {
+          "connection": 16,
+          "distance": 31,
+          "width": 3
+        },
+        {
+          "connection": 8,
+          "distance": 32,
+          "width": 4
+        },
+        {
+          "connection": 19,
+          "distance": 36,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "cords": {
+        "x": 316,
+        "y": 97
+      },
+      "connected_nodes": [
+        {
+          "connection": 15,
+          "distance": 10,
+          "width": 6
+        },
+        {
+          "connection": 10,
+          "distance": 17,
+          "width": 4
+        },
+        {
+          "connection": 11,
+          "distance": 18,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "cords": {
+        "x": 223,
+        "y": 98
+      },
+      "connected_nodes": [
+        {
+          "connection": 14,
+          "distance": 16,
+          "width": 3
+        },
+        {
+          "connection": 13,
+          "distance": 17,
+          "width": 3
+        },
+        {
+          "connection": 12,
+          "distance": 20,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "cords": {
+        "x": 142,
+        "y": 101
+      },
+      "connected_nodes": [
+        {
+          "connection": 26,
+          "distance": 15,
+          "width": 3
+        },
+        {
+          "connection": 28,
+          "distance": 19,
+          "width": 6
+        },
+        {
+          "connection": 22,
+          "distance": 27,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "cords": {
+        "x": 348,
+        "y": 103
+      },
+      "connected_nodes": [
+        {
+          "connection": 24,
+          "distance": 8,
+          "width": 5
+        },
+        {
+          "connection": 18,
+          "distance": 33,
+          "width": 5
+        },
+        {
+          "connection": 11,
+          "distance": 34,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "cords": {
+        "x": 169,
+        "y": 106
+      },
+      "connected_nodes": [
+        {
+          "connection": 25,
+          "distance": 6,
+          "width": 5
+        },
+        {
+          "connection": 23,
+          "distance": 11,
+          "width": 3
+        },
+        {
+          "connection": 26,
+          "distance": 23,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "cords": {
+        "x": 180,
+        "y": 109
+      },
+      "connected_nodes": [
+        {
+          "connection": 25,
+          "distance": 7,
+          "width": 3
+        },
+        {
+          "connection": 22,
+          "distance": 11,
+          "width": 6
+        },
+        {
+          "connection": 26,
+          "distance": 33,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "cords": {
+        "x": 348,
+        "y": 111
+      },
+      "connected_nodes": [
+        {
+          "connection": 21,
+          "distance": 8,
+          "width": 4
+        },
+        {
+          "connection": 33,
+          "distance": 28,
+          "width": 3
+        },
+        {
+          "connection": 32,
+          "distance": 28,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "cords": {
+        "x": 173,
+        "y": 111
+      },
+      "connected_nodes": [
+        {
+          "connection": 22,
+          "distance": 6,
+          "width": 5
+        },
+        {
+          "connection": 23,
+          "distance": 7,
+          "width": 4
+        },
+        {
+          "connection": 26,
+          "distance": 25,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "cords": {
+        "x": 148,
+        "y": 115
+      },
+      "connected_nodes": [
+        {
+          "connection": 28,
+          "distance": 8,
+          "width": 5
+        },
+        {
+          "connection": 31,
+          "distance": 15,
+          "width": 4
+        },
+        {
+          "connection": 20,
+          "distance": 15,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "cords": {
+        "x": 384,
+        "y": 117
+      },
+      "connected_nodes": [
+        {
+          "connection": 29,
+          "distance": 6,
+          "width": 6
+        },
+        {
+          "connection": 30,
+          "distance": 10,
+          "width": 6
+        },
+        {
+          "connection": 33,
+          "distance": 31,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "cords": {
+        "x": 142,
+        "y": 120
+      },
+      "connected_nodes": [
+        {
+          "connection": 26,
+          "distance": 8,
+          "width": 3
+        },
+        {
+          "connection": 31,
+          "distance": 11,
+          "width": 5
+        },
+        {
+          "connection": 20,
+          "distance": 19,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "cords": {
+        "x": 385,
+        "y": 123
+      },
+      "connected_nodes": [
+        {
+          "connection": 30,
+          "distance": 4,
+          "width": 6
+        },
+        {
+          "connection": 27,
+          "distance": 6,
+          "width": 3
+        },
+        {
+          "connection": 33,
+          "distance": 28,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "cords": {
+        "x": 385,
+        "y": 127
+      },
+      "connected_nodes": [
+        {
+          "connection": 29,
+          "distance": 4,
+          "width": 5
+        },
+        {
+          "connection": 27,
+          "distance": 10,
+          "width": 4
+        },
+        {
+          "connection": 33,
+          "distance": 27,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "cords": {
+        "x": 147,
+        "y": 130
+      },
+      "connected_nodes": [
+        {
+          "connection": 28,
+          "distance": 11,
+          "width": 5
+        },
+        {
+          "connection": 26,
+          "distance": 15,
+          "width": 6
+        },
+        {
+          "connection": 34,
+          "distance": 18,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "cords": {
+        "x": 336,
+        "y": 136
+      },
+      "connected_nodes": [
+        {
+          "connection": 33,
+          "distance": 24,
+          "width": 4
+        },
+        {
+          "connection": 24,
+          "distance": 28,
+          "width": 3
+        },
+        {
+          "connection": 44,
+          "distance": 29,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "cords": {
+        "x": 360,
+        "y": 136
+      },
+      "connected_nodes": [
+        {
+          "connection": 32,
+          "distance": 24,
+          "width": 5
+        },
+        {
+          "connection": 43,
+          "distance": 26,
+          "width": 4
+        },
+        {
+          "connection": 30,
+          "distance": 27,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "cords": {
+        "x": 142,
+        "y": 147
+      },
+      "connected_nodes": [
+        {
+          "connection": 37,
+          "distance": 17,
+          "width": 6
+        },
+        {
+          "connection": 31,
+          "distance": 18,
+          "width": 3
+        },
+        {
+          "connection": 28,
+          "distance": 27,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "cords": {
+        "x": 223,
+        "y": 146
+      },
+      "connected_nodes": [
+        {
+          "connection": 39,
+          "distance": 12,
+          "width": 3
+        },
+        {
+          "connection": 41,
+          "distance": 15,
+          "width": 3
+        },
+        {
+          "connection": 38,
+          "distance": 20,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "cords": {
+        "x": 182,
+        "y": 147
+      },
+      "connected_nodes": [
+        {
+          "connection": 37,
+          "distance": 23,
+          "width": 5
+        },
+        {
+          "connection": 25,
+          "distance": 37,
+          "width": 6
+        },
+        {
+          "connection": 23,
+          "distance": 38,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "cords": {
+        "x": 159,
+        "y": 148
+      },
+      "connected_nodes": [
+        {
+          "connection": 34,
+          "distance": 17,
+          "width": 5
+        },
+        {
+          "connection": 31,
+          "distance": 22,
+          "width": 4
+        },
+        {
+          "connection": 36,
+          "distance": 23,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "cords": {
+        "x": 242,
+        "y": 151
+      },
+      "connected_nodes": [
+        {
+          "connection": 39,
+          "distance": 9,
+          "width": 3
+        },
+        {
+          "connection": 41,
+          "distance": 11,
+          "width": 4
+        },
+        {
+          "connection": 35,
+          "distance": 20,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "cords": {
+        "x": 233,
+        "y": 153
+      },
+      "connected_nodes": [
+        {
+          "connection": 41,
+          "distance": 4,
+          "width": 5
+        },
+        {
+          "connection": 38,
+          "distance": 9,
+          "width": 4
+        },
+        {
+          "connection": 35,
+          "distance": 12,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "cords": {
+        "x": 393,
+        "y": 154
+      },
+      "connected_nodes": [
+        {
+          "connection": 47,
+          "distance": 16,
+          "width": 3
+        },
+        {
+          "connection": 30,
+          "distance": 28,
+          "width": 4
+        },
+        {
+          "connection": 62,
+          "distance": 32,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "cords": {
+        "x": 233,
+        "y": 157
+      },
+      "connected_nodes": [
+        {
+          "connection": 39,
+          "distance": 4,
+          "width": 4
+        },
+        {
+          "connection": 38,
+          "distance": 11,
+          "width": 5
+        },
+        {
+          "connection": 35,
+          "distance": 15,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "cords": {
+        "x": 441,
+        "y": 161
+      },
+      "connected_nodes": [
+        {
+          "connection": 62,
+          "distance": 39,
+          "width": 5
+        },
+        {
+          "connection": 47,
+          "distance": 48,
+          "width": 6
+        },
+        {
+          "connection": 40,
+          "distance": 49,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "cords": {
+        "x": 361,
+        "y": 162
+      },
+      "connected_nodes": [
+        {
+          "connection": 46,
+          "distance": 8,
+          "width": 6
+        },
+        {
+          "connection": 50,
+          "distance": 12,
+          "width": 4
+        },
+        {
+          "connection": 65,
+          "distance": 25,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "cords": {
+        "x": 327,
+        "y": 164
+      },
+      "connected_nodes": [
+        {
+          "connection": 45,
+          "distance": 13,
+          "width": 5
+        },
+        {
+          "connection": 55,
+          "distance": 14,
+          "width": 4
+        },
+        {
+          "connection": 53,
+          "distance": 16,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "cords": {
+        "x": 314,
+        "y": 166
+      },
+      "connected_nodes": [
+        {
+          "connection": 44,
+          "distance": 13,
+          "width": 4
+        },
+        {
+          "connection": 55,
+          "distance": 20,
+          "width": 4
+        },
+        {
+          "connection": 53,
+          "distance": 24,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "cords": {
+        "x": 362,
+        "y": 170
+      },
+      "connected_nodes": [
+        {
+          "connection": 50,
+          "distance": 4,
+          "width": 3
+        },
+        {
+          "connection": 43,
+          "distance": 8,
+          "width": 4
+        },
+        {
+          "connection": 65,
+          "distance": 17,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "cords": {
+        "x": 394,
+        "y": 170
+      },
+      "connected_nodes": [
+        {
+          "connection": 40,
+          "distance": 16,
+          "width": 5
+        },
+        {
+          "connection": 62,
+          "distance": 18,
+          "width": 3
+        },
+        {
+          "connection": 46,
+          "distance": 32,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "cords": {
+        "x": 269,
+        "y": 172
+      },
+      "connected_nodes": [
+        {
+          "connection": 59,
+          "distance": 20,
+          "width": 6
+        },
+        {
+          "connection": 61,
+          "distance": 26,
+          "width": 4
+        },
+        {
+          "connection": 58,
+          "distance": 31,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "cords": {
+        "x": 233,
+        "y": 172
+      },
+      "connected_nodes": [
+        {
+          "connection": 54,
+          "distance": 8,
+          "width": 4
+        },
+        {
+          "connection": 57,
+          "distance": 10,
+          "width": 3
+        },
+        {
+          "connection": 58,
+          "distance": 12,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "cords": {
+        "x": 360,
+        "y": 174
+      },
+      "connected_nodes": [
+        {
+          "connection": 46,
+          "distance": 4,
+          "width": 3
+        },
+        {
+          "connection": 43,
+          "distance": 12,
+          "width": 3
+        },
+        {
+          "connection": 65,
+          "distance": 13,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "cords": {
+        "x": 110,
+        "y": 175
+      },
+      "connected_nodes": [
+        {
+          "connection": 63,
+          "distance": 17,
+          "width": 4
+        },
+        {
+          "connection": 72,
+          "distance": 27,
+          "width": 6
+        },
+        {
+          "connection": 52,
+          "distance": 30,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "cords": {
+        "x": 80,
+        "y": 177
+      },
+      "connected_nodes": [
+        {
+          "connection": 51,
+          "distance": 30,
+          "width": 4
+        },
+        {
+          "connection": 76,
+          "distance": 30,
+          "width": 3
+        },
+        {
+          "connection": 80,
+          "distance": 36,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "cords": {
+        "x": 335,
+        "y": 178
+      },
+      "connected_nodes": [
+        {
+          "connection": 56,
+          "distance": 4,
+          "width": 4
+        },
+        {
+          "connection": 55,
+          "distance": 5,
+          "width": 5
+        },
+        {
+          "connection": 44,
+          "distance": 16,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "cords": {
+        "x": 237,
+        "y": 179
+      },
+      "connected_nodes": [
+        {
+          "connection": 57,
+          "distance": 3,
+          "width": 5
+        },
+        {
+          "connection": 58,
+          "distance": 4,
+          "width": 4
+        },
+        {
+          "connection": 49,
+          "distance": 8,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "cords": {
+        "x": 330,
+        "y": 178
+      },
+      "connected_nodes": [
+        {
+          "connection": 53,
+          "distance": 5,
+          "width": 4
+        },
+        {
+          "connection": 56,
+          "distance": 9,
+          "width": 6
+        },
+        {
+          "connection": 44,
+          "distance": 14,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "cords": {
+        "x": 339,
+        "y": 178
+      },
+      "connected_nodes": [
+        {
+          "connection": 53,
+          "distance": 4,
+          "width": 4
+        },
+        {
+          "connection": 55,
+          "distance": 9,
+          "width": 3
+        },
+        {
+          "connection": 44,
+          "distance": 18,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "cords": {
+        "x": 236,
+        "y": 182
+      },
+      "connected_nodes": [
+        {
+          "connection": 54,
+          "distance": 3,
+          "width": 4
+        },
+        {
+          "connection": 58,
+          "distance": 4,
+          "width": 3
+        },
+        {
+          "connection": 61,
+          "distance": 9,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "cords": {
+        "x": 240,
+        "y": 182
+      },
+      "connected_nodes": [
+        {
+          "connection": 57,
+          "distance": 4,
+          "width": 4
+        },
+        {
+          "connection": 54,
+          "distance": 4,
+          "width": 5
+        },
+        {
+          "connection": 61,
+          "distance": 5,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "cords": {
+        "x": 251,
+        "y": 181
+      },
+      "connected_nodes": [
+        {
+          "connection": 61,
+          "distance": 6,
+          "width": 4
+        },
+        {
+          "connection": 58,
+          "distance": 11,
+          "width": 3
+        },
+        {
+          "connection": 54,
+          "distance": 14,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "cords": {
+        "x": 222,
+        "y": 182
+      },
+      "connected_nodes": [
+        {
+          "connection": 57,
+          "distance": 14,
+          "width": 4
+        },
+        {
+          "connection": 49,
+          "distance": 15,
+          "width": 5
+        },
+        {
+          "connection": 67,
+          "distance": 15,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "cords": {
+        "x": 245,
+        "y": 182
+      },
+      "connected_nodes": [
+        {
+          "connection": 58,
+          "distance": 5,
+          "width": 3
+        },
+        {
+          "connection": 59,
+          "distance": 6,
+          "width": 3
+        },
+        {
+          "connection": 54,
+          "distance": 9,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "cords": {
+        "x": 408,
+        "y": 182
+      },
+      "connected_nodes": [
+        {
+          "connection": 47,
+          "distance": 18,
+          "width": 5
+        },
+        {
+          "connection": 40,
+          "distance": 32,
+          "width": 4
+        },
+        {
+          "connection": 42,
+          "distance": 39,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "cords": {
+        "x": 124,
+        "y": 185
+      },
+      "connected_nodes": [
+        {
+          "connection": 72,
+          "distance": 15,
+          "width": 5
+        },
+        {
+          "connection": 51,
+          "distance": 17,
+          "width": 5
+        },
+        {
+          "connection": 73,
+          "distance": 29,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "cords": {
+        "x": 173,
+        "y": 186
+      },
+      "connected_nodes": [
+        {
+          "connection": 66,
+          "distance": 2,
+          "width": 4
+        },
+        {
+          "connection": 69,
+          "distance": 21,
+          "width": 4
+        },
+        {
+          "connection": 73,
+          "distance": 31,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "cords": {
+        "x": 360,
+        "y": 187
+      },
+      "connected_nodes": [
+        {
+          "connection": 68,
+          "distance": 3,
+          "width": 4
+        },
+        {
+          "connection": 50,
+          "distance": 13,
+          "width": 4
+        },
+        {
+          "connection": 46,
+          "distance": 17,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "cords": {
+        "x": 172,
+        "y": 188
+      },
+      "connected_nodes": [
+        {
+          "connection": 64,
+          "distance": 2,
+          "width": 3
+        },
+        {
+          "connection": 69,
+          "distance": 20,
+          "width": 4
+        },
+        {
+          "connection": 73,
+          "distance": 29,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "cords": {
+        "x": 208,
+        "y": 188
+      },
+      "connected_nodes": [
+        {
+          "connection": 70,
+          "distance": 12,
+          "width": 5
+        },
+        {
+          "connection": 60,
+          "distance": 15,
+          "width": 6
+        },
+        {
+          "connection": 77,
+          "distance": 19,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "cords": {
+        "x": 358,
+        "y": 189
+      },
+      "connected_nodes": [
+        {
+          "connection": 65,
+          "distance": 3,
+          "width": 5
+        },
+        {
+          "connection": 50,
+          "distance": 15,
+          "width": 5
+        },
+        {
+          "connection": 78,
+          "distance": 19,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "cords": {
+        "x": 153,
+        "y": 193
+      },
+      "connected_nodes": [
+        {
+          "connection": 73,
+          "distance": 11,
+          "width": 6
+        },
+        {
+          "connection": 66,
+          "distance": 20,
+          "width": 6
+        },
+        {
+          "connection": 64,
+          "distance": 21,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "cords": {
+        "x": 215,
+        "y": 198
+      },
+      "connected_nodes": [
+        {
+          "connection": 67,
+          "distance": 12,
+          "width": 5
+        },
+        {
+          "connection": 77,
+          "distance": 16,
+          "width": 6
+        },
+        {
+          "connection": 81,
+          "distance": 17,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "cords": {
+        "x": 295,
+        "y": 199
+      },
+      "connected_nodes": [
+        {
+          "connection": 74,
+          "distance": 4,
+          "width": 4
+        },
+        {
+          "connection": 75,
+          "distance": 6,
+          "width": 4
+        },
+        {
+          "connection": 48,
+          "distance": 37,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "cords": {
+        "x": 121,
+        "y": 200
+      },
+      "connected_nodes": [
+        {
+          "connection": 63,
+          "distance": 15,
+          "width": 3
+        },
+        {
+          "connection": 73,
+          "distance": 26,
+          "width": 3
+        },
+        {
+          "connection": 51,
+          "distance": 27,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "cords": {
+        "x": 147,
+        "y": 202
+      },
+      "connected_nodes": [
+        {
+          "connection": 69,
+          "distance": 11,
+          "width": 4
+        },
+        {
+          "connection": 72,
+          "distance": 26,
+          "width": 5
+        },
+        {
+          "connection": 63,
+          "distance": 29,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "cords": {
+        "x": 293,
+        "y": 202
+      },
+      "connected_nodes": [
+        {
+          "connection": 71,
+          "distance": 4,
+          "width": 6
+        },
+        {
+          "connection": 75,
+          "distance": 6,
+          "width": 4
+        },
+        {
+          "connection": 48,
+          "distance": 38,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "cords": {
+        "x": 299,
+        "y": 204
+      },
+      "connected_nodes": [
+        {
+          "connection": 74,
+          "distance": 6,
+          "width": 3
+        },
+        {
+          "connection": 71,
+          "distance": 6,
+          "width": 3
+        },
+        {
+          "connection": 55,
+          "distance": 40,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "cords": {
+        "x": 78,
+        "y": 207
+      },
+      "connected_nodes": [
+        {
+          "connection": 80,
+          "distance": 8,
+          "width": 4
+        },
+        {
+          "connection": 86,
+          "distance": 19,
+          "width": 3
+        },
+        {
+          "connection": 91,
+          "distance": 25,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "cords": {
+        "x": 201,
+        "y": 206
+      },
+      "connected_nodes": [
+        {
+          "connection": 82,
+          "distance": 9,
+          "width": 4
+        },
+        {
+          "connection": 81,
+          "distance": 11,
+          "width": 3
+        },
+        {
+          "connection": 70,
+          "distance": 16,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "cords": {
+        "x": 354,
+        "y": 208
+      },
+      "connected_nodes": [
+        {
+          "connection": 85,
+          "distance": 16,
+          "width": 6
+        },
+        {
+          "connection": 68,
+          "distance": 19,
+          "width": 4
+        },
+        {
+          "connection": 65,
+          "distance": 22,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "cords": {
+        "x": 52,
+        "y": 212
+      },
+      "connected_nodes": [
+        {
+          "connection": 88,
+          "distance": 17,
+          "width": 5
+        },
+        {
+          "connection": 93,
+          "distance": 24,
+          "width": 4
+        },
+        {
+          "connection": 95,
+          "distance": 25,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "cords": {
+        "x": 83,
+        "y": 213
+      },
+      "connected_nodes": [
+        {
+          "connection": 76,
+          "distance": 8,
+          "width": 6
+        },
+        {
+          "connection": 86,
+          "distance": 12,
+          "width": 6
+        },
+        {
+          "connection": 91,
+          "distance": 18,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "cords": {
+        "x": 209,
+        "y": 214
+      },
+      "connected_nodes": [
+        {
+          "connection": 82,
+          "distance": 8,
+          "width": 4
+        },
+        {
+          "connection": 77,
+          "distance": 11,
+          "width": 5
+        },
+        {
+          "connection": 70,
+          "distance": 17,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "cords": {
+        "x": 201,
+        "y": 215
+      },
+      "connected_nodes": [
+        {
+          "connection": 81,
+          "distance": 8,
+          "width": 5
+        },
+        {
+          "connection": 77,
+          "distance": 9,
+          "width": 4
+        },
+        {
+          "connection": 70,
+          "distance": 22,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "cords": {
+        "x": 385,
+        "y": 221
+      },
+      "connected_nodes": [
+        {
+          "connection": 84,
+          "distance": 3,
+          "width": 4
+        },
+        {
+          "connection": 87,
+          "distance": 3,
+          "width": 6
+        },
+        {
+          "connection": 90,
+          "distance": 9,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "cords": {
+        "x": 388,
+        "y": 221
+      },
+      "connected_nodes": [
+        {
+          "connection": 83,
+          "distance": 3,
+          "width": 5
+        },
+        {
+          "connection": 87,
+          "distance": 5,
+          "width": 5
+        },
+        {
+          "connection": 90,
+          "distance": 9,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "cords": {
+        "x": 352,
+        "y": 224
+      },
+      "connected_nodes": [
+        {
+          "connection": 92,
+          "distance": 11,
+          "width": 3
+        },
+        {
+          "connection": 94,
+          "distance": 11,
+          "width": 5
+        },
+        {
+          "connection": 78,
+          "distance": 16,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "cords": {
+        "x": 83,
+        "y": 225
+      },
+      "connected_nodes": [
+        {
+          "connection": 91,
+          "distance": 6,
+          "width": 3
+        },
+        {
+          "connection": 80,
+          "distance": 12,
+          "width": 4
+        },
+        {
+          "connection": 96,
+          "distance": 17,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "cords": {
+        "x": 384,
+        "y": 224
+      },
+      "connected_nodes": [
+        {
+          "connection": 83,
+          "distance": 3,
+          "width": 3
+        },
+        {
+          "connection": 84,
+          "distance": 5,
+          "width": 3
+        },
+        {
+          "connection": 90,
+          "distance": 6,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "cords": {
+        "x": 61,
+        "y": 227
+      },
+      "connected_nodes": [
+        {
+          "connection": 79,
+          "distance": 17,
+          "width": 5
+        },
+        {
+          "connection": 93,
+          "distance": 18,
+          "width": 5
+        },
+        {
+          "connection": 97,
+          "distance": 19,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "cords": {
+        "x": 226,
+        "y": 227
+      },
+      "connected_nodes": [
+        {
+          "connection": 81,
+          "distance": 21,
+          "width": 4
+        },
+        {
+          "connection": 98,
+          "distance": 27,
+          "width": 5
+        },
+        {
+          "connection": 82,
+          "distance": 28,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "cords": {
+        "x": 386,
+        "y": 230
+      },
+      "connected_nodes": [
+        {
+          "connection": 87,
+          "distance": 6,
+          "width": 5
+        },
+        {
+          "connection": 83,
+          "distance": 9,
+          "width": 4
+        },
+        {
+          "connection": 84,
+          "distance": 9,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "cords": {
+        "x": 85,
+        "y": 231
+      },
+      "connected_nodes": [
+        {
+          "connection": 86,
+          "distance": 6,
+          "width": 4
+        },
+        {
+          "connection": 96,
+          "distance": 13,
+          "width": 4
+        },
+        {
+          "connection": 80,
+          "distance": 18,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "cords": {
+        "x": 343,
+        "y": 230
+      },
+      "connected_nodes": [
+        {
+          "connection": 85,
+          "distance": 11,
+          "width": 6
+        },
+        {
+          "connection": 94,
+          "distance": 15,
+          "width": 6
+        },
+        {
+          "connection": 78,
+          "distance": 25,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "cords": {
+        "x": 45,
+        "y": 235
+      },
+      "connected_nodes": [
+        {
+          "connection": 95,
+          "distance": 2,
+          "width": 4
+        },
+        {
+          "connection": 97,
+          "distance": 17,
+          "width": 6
+        },
+        {
+          "connection": 88,
+          "distance": 18,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "cords": {
+        "x": 357,
+        "y": 234
+      },
+      "connected_nodes": [
+        {
+          "connection": 85,
+          "distance": 11,
+          "width": 3
+        },
+        {
+          "connection": 92,
+          "distance": 15,
+          "width": 4
+        },
+        {
+          "connection": 78,
+          "distance": 26,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "cords": {
+        "x": 43,
+        "y": 235
+      },
+      "connected_nodes": [
+        {
+          "connection": 93,
+          "distance": 2,
+          "width": 3
+        },
+        {
+          "connection": 97,
+          "distance": 19,
+          "width": 4
+        },
+        {
+          "connection": 88,
+          "distance": 20,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "cords": {
+        "x": 76,
+        "y": 240
+      },
+      "connected_nodes": [
+        {
+          "connection": 101,
+          "distance": 10,
+          "width": 3
+        },
+        {
+          "connection": 91,
+          "distance": 13,
+          "width": 5
+        },
+        {
+          "connection": 102,
+          "distance": 15,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "cords": {
+        "x": 58,
+        "y": 246
+      },
+      "connected_nodes": [
+        {
+          "connection": 105,
+          "distance": 16,
+          "width": 3
+        },
+        {
+          "connection": 93,
+          "distance": 17,
+          "width": 3
+        },
+        {
+          "connection": 95,
+          "distance": 19,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "cords": {
+        "x": 207,
+        "y": 246
+      },
+      "connected_nodes": [
+        {
+          "connection": 99,
+          "distance": 12,
+          "width": 5
+        },
+        {
+          "connection": 103,
+          "distance": 13,
+          "width": 6
+        },
+        {
+          "connection": 89,
+          "distance": 27,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "cords": {
+        "x": 195,
+        "y": 247
+      },
+      "connected_nodes": [
+        {
+          "connection": 103,
+          "distance": 6,
+          "width": 5
+        },
+        {
+          "connection": 98,
+          "distance": 12,
+          "width": 3
+        },
+        {
+          "connection": 82,
+          "distance": 33,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "cords": {
+        "x": 459,
+        "y": 248
+      },
+      "connected_nodes": [
+        {
+          "connection": 104,
+          "distance": 6,
+          "width": 5
+        },
+        {
+          "connection": 106,
+          "distance": 7,
+          "width": 5
+        },
+        {
+          "connection": 132,
+          "distance": 65,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "cords": {
+        "x": 77,
+        "y": 250
+      },
+      "connected_nodes": [
+        {
+          "connection": 102,
+          "distance": 5,
+          "width": 6
+        },
+        {
+          "connection": 105,
+          "distance": 8,
+          "width": 6
+        },
+        {
+          "connection": 96,
+          "distance": 10,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "cords": {
+        "x": 80,
+        "y": 254
+      },
+      "connected_nodes": [
+        {
+          "connection": 101,
+          "distance": 5,
+          "width": 5
+        },
+        {
+          "connection": 105,
+          "distance": 9,
+          "width": 3
+        },
+        {
+          "connection": 107,
+          "distance": 13,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "cords": {
+        "x": 196,
+        "y": 253
+      },
+      "connected_nodes": [
+        {
+          "connection": 99,
+          "distance": 6,
+          "width": 3
+        },
+        {
+          "connection": 98,
+          "distance": 13,
+          "width": 6
+        },
+        {
+          "connection": 109,
+          "distance": 32,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "cords": {
+        "x": 460,
+        "y": 254
+      },
+      "connected_nodes": [
+        {
+          "connection": 106,
+          "distance": 1,
+          "width": 6
+        },
+        {
+          "connection": 100,
+          "distance": 6,
+          "width": 3
+        },
+        {
+          "connection": 132,
+          "distance": 60,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "cords": {
+        "x": 71,
+        "y": 255
+      },
+      "connected_nodes": [
+        {
+          "connection": 101,
+          "distance": 8,
+          "width": 4
+        },
+        {
+          "connection": 102,
+          "distance": 9,
+          "width": 5
+        },
+        {
+          "connection": 107,
+          "distance": 12,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "cords": {
+        "x": 459,
+        "y": 255
+      },
+      "connected_nodes": [
+        {
+          "connection": 104,
+          "distance": 1,
+          "width": 5
+        },
+        {
+          "connection": 100,
+          "distance": 7,
+          "width": 4
+        },
+        {
+          "connection": 132,
+          "distance": 59,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "cords": {
+        "x": 76,
+        "y": 266
+      },
+      "connected_nodes": [
+        {
+          "connection": 110,
+          "distance": 5,
+          "width": 4
+        },
+        {
+          "connection": 111,
+          "distance": 10,
+          "width": 6
+        },
+        {
+          "connection": 105,
+          "distance": 12,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "cords": {
+        "x": 158,
+        "y": 270
+      },
+      "connected_nodes": [
+        {
+          "connection": 109,
+          "distance": 11,
+          "width": 5
+        },
+        {
+          "connection": 103,
+          "distance": 42,
+          "width": 6
+        },
+        {
+          "connection": 99,
+          "distance": 44,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "cords": {
+        "x": 169,
+        "y": 270
+      },
+      "connected_nodes": [
+        {
+          "connection": 108,
+          "distance": 11,
+          "width": 6
+        },
+        {
+          "connection": 103,
+          "distance": 32,
+          "width": 4
+        },
+        {
+          "connection": 99,
+          "distance": 35,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "cords": {
+        "x": 75,
+        "y": 271
+      },
+      "connected_nodes": [
+        {
+          "connection": 107,
+          "distance": 5,
+          "width": 4
+        },
+        {
+          "connection": 111,
+          "distance": 10,
+          "width": 3
+        },
+        {
+          "connection": 117,
+          "distance": 13,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "cords": {
+        "x": 85,
+        "y": 271
+      },
+      "connected_nodes": [
+        {
+          "connection": 112,
+          "distance": 6,
+          "width": 4
+        },
+        {
+          "connection": 110,
+          "distance": 10,
+          "width": 6
+        },
+        {
+          "connection": 107,
+          "distance": 10,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "cords": {
+        "x": 91,
+        "y": 271
+      },
+      "connected_nodes": [
+        {
+          "connection": 111,
+          "distance": 6,
+          "width": 6
+        },
+        {
+          "connection": 114,
+          "distance": 14,
+          "width": 6
+        },
+        {
+          "connection": 107,
+          "distance": 16,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "cords": {
+        "x": 307,
+        "y": 270
+      },
+      "connected_nodes": [
+        {
+          "connection": 118,
+          "distance": 16,
+          "width": 5
+        },
+        {
+          "connection": 119,
+          "distance": 18,
+          "width": 3
+        },
+        {
+          "connection": 125,
+          "distance": 38,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "cords": {
+        "x": 105,
+        "y": 272
+      },
+      "connected_nodes": [
+        {
+          "connection": 115,
+          "distance": 7,
+          "width": 4
+        },
+        {
+          "connection": 112,
+          "distance": 14,
+          "width": 4
+        },
+        {
+          "connection": 111,
+          "distance": 20,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "cords": {
+        "x": 112,
+        "y": 273
+      },
+      "connected_nodes": [
+        {
+          "connection": 114,
+          "distance": 7,
+          "width": 5
+        },
+        {
+          "connection": 112,
+          "distance": 21,
+          "width": 6
+        },
+        {
+          "connection": 111,
+          "distance": 27,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "cords": {
+        "x": 394,
+        "y": 279
+      },
+      "connected_nodes": [
+        {
+          "connection": 123,
+          "distance": 30,
+          "width": 4
+        },
+        {
+          "connection": 130,
+          "distance": 38,
+          "width": 5
+        },
+        {
+          "connection": 124,
+          "distance": 44,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "cords": {
+        "x": 73,
+        "y": 284
+      },
+      "connected_nodes": [
+        {
+          "connection": 110,
+          "distance": 13,
+          "width": 4
+        },
+        {
+          "connection": 122,
+          "distance": 16,
+          "width": 3
+        },
+        {
+          "connection": 111,
+          "distance": 18,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "cords": {
+        "x": 311,
+        "y": 286
+      },
+      "connected_nodes": [
+        {
+          "connection": 119,
+          "distance": 1,
+          "width": 5
+        },
+        {
+          "connection": 113,
+          "distance": 16,
+          "width": 3
+        },
+        {
+          "connection": 125,
+          "distance": 23,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "cords": {
+        "x": 312,
+        "y": 287
+      },
+      "connected_nodes": [
+        {
+          "connection": 118,
+          "distance": 1,
+          "width": 4
+        },
+        {
+          "connection": 113,
+          "distance": 18,
+          "width": 3
+        },
+        {
+          "connection": 125,
+          "distance": 21,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "cords": {
+        "x": 237,
+        "y": 292
+      },
+      "connected_nodes": [
+        {
+          "connection": 121,
+          "distance": 30,
+          "width": 6
+        },
+        {
+          "connection": 136,
+          "distance": 50,
+          "width": 6
+        },
+        {
+          "connection": 98,
+          "distance": 55,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "cords": {
+        "x": 207,
+        "y": 293
+      },
+      "connected_nodes": [
+        {
+          "connection": 120,
+          "distance": 30,
+          "width": 6
+        },
+        {
+          "connection": 136,
+          "distance": 35,
+          "width": 6
+        },
+        {
+          "connection": 103,
+          "distance": 41,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "cords": {
+        "x": 82,
+        "y": 297
+      },
+      "connected_nodes": [
+        {
+          "connection": 129,
+          "distance": 9,
+          "width": 4
+        },
+        {
+          "connection": 126,
+          "distance": 11,
+          "width": 3
+        },
+        {
+          "connection": 127,
+          "distance": 13,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "cords": {
+        "x": 372,
+        "y": 299
+      },
+      "connected_nodes": [
+        {
+          "connection": 130,
+          "distance": 9,
+          "width": 6
+        },
+        {
+          "connection": 124,
+          "distance": 16,
+          "width": 5
+        },
+        {
+          "connection": 116,
+          "distance": 30,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "cords": {
+        "x": 356,
+        "y": 301
+      },
+      "connected_nodes": [
+        {
+          "connection": 130,
+          "distance": 12,
+          "width": 4
+        },
+        {
+          "connection": 123,
+          "distance": 16,
+          "width": 3
+        },
+        {
+          "connection": 135,
+          "distance": 28,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "cords": {
+        "x": 327,
+        "y": 302
+      },
+      "connected_nodes": [
+        {
+          "connection": 119,
+          "distance": 21,
+          "width": 5
+        },
+        {
+          "connection": 118,
+          "distance": 23,
+          "width": 6
+        },
+        {
+          "connection": 135,
+          "distance": 26,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "cords": {
+        "x": 90,
+        "y": 304
+      },
+      "connected_nodes": [
+        {
+          "connection": 127,
+          "distance": 2,
+          "width": 5
+        },
+        {
+          "connection": 129,
+          "distance": 8,
+          "width": 5
+        },
+        {
+          "connection": 122,
+          "distance": 11,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "cords": {
+        "x": 92,
+        "y": 305
+      },
+      "connected_nodes": [
+        {
+          "connection": 126,
+          "distance": 2,
+          "width": 3
+        },
+        {
+          "connection": 129,
+          "distance": 10,
+          "width": 5
+        },
+        {
+          "connection": 122,
+          "distance": 13,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "cords": {
+        "x": 54,
+        "y": 307
+      },
+      "connected_nodes": [
+        {
+          "connection": 131,
+          "distance": 18,
+          "width": 6
+        },
+        {
+          "connection": 133,
+          "distance": 27,
+          "width": 6
+        },
+        {
+          "connection": 129,
+          "distance": 28,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "cords": {
+        "x": 82,
+        "y": 306
+      },
+      "connected_nodes": [
+        {
+          "connection": 133,
+          "distance": 7,
+          "width": 5
+        },
+        {
+          "connection": 126,
+          "distance": 8,
+          "width": 5
+        },
+        {
+          "connection": 122,
+          "distance": 9,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "cords": {
+        "x": 367,
+        "y": 306
+      },
+      "connected_nodes": [
+        {
+          "connection": 123,
+          "distance": 9,
+          "width": 3
+        },
+        {
+          "connection": 124,
+          "distance": 12,
+          "width": 6
+        },
+        {
+          "connection": 135,
+          "distance": 32,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "cords": {
+        "x": 72,
+        "y": 308
+      },
+      "connected_nodes": [
+        {
+          "connection": 133,
+          "distance": 9,
+          "width": 5
+        },
+        {
+          "connection": 129,
+          "distance": 10,
+          "width": 4
+        },
+        {
+          "connection": 122,
+          "distance": 15,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "cords": {
+        "x": 485,
+        "y": 308
+      },
+      "connected_nodes": [
+        {
+          "connection": 144,
+          "distance": 52,
+          "width": 6
+        },
+        {
+          "connection": 106,
+          "distance": 59,
+          "width": 4
+        },
+        {
+          "connection": 104,
+          "distance": 60,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "cords": {
+        "x": 80,
+        "y": 313
+      },
+      "connected_nodes": [
+        {
+          "connection": 129,
+          "distance": 7,
+          "width": 5
+        },
+        {
+          "connection": 131,
+          "distance": 9,
+          "width": 4
+        },
+        {
+          "connection": 126,
+          "distance": 13,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "cords": {
+        "x": 107,
+        "y": 321
+      },
+      "connected_nodes": [
+        {
+          "connection": 137,
+          "distance": 11,
+          "width": 5
+        },
+        {
+          "connection": 140,
+          "distance": 16,
+          "width": 5
+        },
+        {
+          "connection": 127,
+          "distance": 22,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "cords": {
+        "x": 340,
+        "y": 324
+      },
+      "connected_nodes": [
+        {
+          "connection": 125,
+          "distance": 26,
+          "width": 5
+        },
+        {
+          "connection": 124,
+          "distance": 28,
+          "width": 3
+        },
+        {
+          "connection": 130,
+          "distance": 32,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "cords": {
+        "x": 203,
+        "y": 328
+      },
+      "connected_nodes": [
+        {
+          "connection": 121,
+          "distance": 35,
+          "width": 4
+        },
+        {
+          "connection": 120,
+          "distance": 50,
+          "width": 3
+        },
+        {
+          "connection": 149,
+          "distance": 54,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "cords": {
+        "x": 103,
+        "y": 331
+      },
+      "connected_nodes": [
+        {
+          "connection": 140,
+          "distance": 5,
+          "width": 4
+        },
+        {
+          "connection": 134,
+          "distance": 11,
+          "width": 3
+        },
+        {
+          "connection": 145,
+          "distance": 16,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "cords": {
+        "x": 283,
+        "y": 334
+      },
+      "connected_nodes": [
+        {
+          "connection": 153,
+          "distance": 53,
+          "width": 6
+        },
+        {
+          "connection": 151,
+          "distance": 53,
+          "width": 5
+        },
+        {
+          "connection": 125,
+          "distance": 54,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "cords": {
+        "x": 51,
+        "y": 335
+      },
+      "connected_nodes": [
+        {
+          "connection": 141,
+          "distance": 12,
+          "width": 4
+        },
+        {
+          "connection": 128,
+          "distance": 28,
+          "width": 4
+        },
+        {
+          "connection": 131,
+          "distance": 34,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "cords": {
+        "x": 103,
+        "y": 336
+      },
+      "connected_nodes": [
+        {
+          "connection": 137,
+          "distance": 5,
+          "width": 5
+        },
+        {
+          "connection": 145,
+          "distance": 11,
+          "width": 5
+        },
+        {
+          "connection": 134,
+          "distance": 16,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "cords": {
+        "x": 63,
+        "y": 336
+      },
+      "connected_nodes": [
+        {
+          "connection": 139,
+          "distance": 12,
+          "width": 3
+        },
+        {
+          "connection": 133,
+          "distance": 29,
+          "width": 4
+        },
+        {
+          "connection": 131,
+          "distance": 29,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "cords": {
+        "x": 139,
+        "y": 338
+      },
+      "connected_nodes": [
+        {
+          "connection": 146,
+          "distance": 12,
+          "width": 5
+        },
+        {
+          "connection": 154,
+          "distance": 32,
+          "width": 6
+        },
+        {
+          "connection": 155,
+          "distance": 32,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "cords": {
+        "x": 370,
+        "y": 339
+      },
+      "connected_nodes": [
+        {
+          "connection": 130,
+          "distance": 33,
+          "width": 3
+        },
+        {
+          "connection": 135,
+          "distance": 34,
+          "width": 3
+        },
+        {
+          "connection": 123,
+          "distance": 40,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "cords": {
+        "x": 446,
+        "y": 343
+      },
+      "connected_nodes": [
+        {
+          "connection": 147,
+          "distance": 26,
+          "width": 5
+        },
+        {
+          "connection": 150,
+          "distance": 37,
+          "width": 4
+        },
+        {
+          "connection": 152,
+          "distance": 38,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "cords": {
+        "x": 100,
+        "y": 347
+      },
+      "connected_nodes": [
+        {
+          "connection": 148,
+          "distance": 10,
+          "width": 5
+        },
+        {
+          "connection": 140,
+          "distance": 11,
+          "width": 5
+        },
+        {
+          "connection": 137,
+          "distance": 16,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "cords": {
+        "x": 147,
+        "y": 347
+      },
+      "connected_nodes": [
+        {
+          "connection": 142,
+          "distance": 12,
+          "width": 6
+        },
+        {
+          "connection": 149,
+          "distance": 21,
+          "width": 5
+        },
+        {
+          "connection": 155,
+          "distance": 22,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "cords": {
+        "x": 422,
+        "y": 352
+      },
+      "connected_nodes": [
+        {
+          "connection": 150,
+          "distance": 13,
+          "width": 4
+        },
+        {
+          "connection": 152,
+          "distance": 14,
+          "width": 4
+        },
+        {
+          "connection": 144,
+          "distance": 26,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "cords": {
+        "x": 99,
+        "y": 357
+      },
+      "connected_nodes": [
+        {
+          "connection": 145,
+          "distance": 10,
+          "width": 4
+        },
+        {
+          "connection": 140,
+          "distance": 21,
+          "width": 3
+        },
+        {
+          "connection": 137,
+          "distance": 26,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "cords": {
+        "x": 161,
+        "y": 362
+      },
+      "connected_nodes": [
+        {
+          "connection": 155,
+          "distance": 15,
+          "width": 6
+        },
+        {
+          "connection": 146,
+          "distance": 21,
+          "width": 5
+        },
+        {
+          "connection": 154,
+          "distance": 31,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "cords": {
+        "x": 415,
+        "y": 363
+      },
+      "connected_nodes": [
+        {
+          "connection": 152,
+          "distance": 1,
+          "width": 6
+        },
+        {
+          "connection": 147,
+          "distance": 13,
+          "width": 3
+        },
+        {
+          "connection": 144,
+          "distance": 37,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "cords": {
+        "x": 327,
+        "y": 364
+      },
+      "connected_nodes": [
+        {
+          "connection": 153,
+          "distance": 1,
+          "width": 3
+        },
+        {
+          "connection": 156,
+          "distance": 12,
+          "width": 5
+        },
+        {
+          "connection": 157,
+          "distance": 13,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "cords": {
+        "x": 414,
+        "y": 364
+      },
+      "connected_nodes": [
+        {
+          "connection": 150,
+          "distance": 1,
+          "width": 5
+        },
+        {
+          "connection": 147,
+          "distance": 14,
+          "width": 5
+        },
+        {
+          "connection": 144,
+          "distance": 38,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "cords": {
+        "x": 326,
+        "y": 365
+      },
+      "connected_nodes": [
+        {
+          "connection": 151,
+          "distance": 1,
+          "width": 5
+        },
+        {
+          "connection": 156,
+          "distance": 11,
+          "width": 5
+        },
+        {
+          "connection": 157,
+          "distance": 12,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "cords": {
+        "x": 131,
+        "y": 369
+      },
+      "connected_nodes": [
+        {
+          "connection": 155,
+          "distance": 17,
+          "width": 3
+        },
+        {
+          "connection": 146,
+          "distance": 27,
+          "width": 5
+        },
+        {
+          "connection": 149,
+          "distance": 31,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "cords": {
+        "x": 148,
+        "y": 369
+      },
+      "connected_nodes": [
+        {
+          "connection": 149,
+          "distance": 15,
+          "width": 3
+        },
+        {
+          "connection": 154,
+          "distance": 17,
+          "width": 5
+        },
+        {
+          "connection": 146,
+          "distance": 22,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "cords": {
+        "x": 328,
+        "y": 376
+      },
+      "connected_nodes": [
+        {
+          "connection": 157,
+          "distance": 1,
+          "width": 3
+        },
+        {
+          "connection": 153,
+          "distance": 11,
+          "width": 5
+        },
+        {
+          "connection": 151,
+          "distance": 12,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "cords": {
+        "x": 327,
+        "y": 377
+      },
+      "connected_nodes": [
+        {
+          "connection": 156,
+          "distance": 1,
+          "width": 4
+        },
+        {
+          "connection": 153,
+          "distance": 12,
+          "width": 3
+        },
+        {
+          "connection": 151,
+          "distance": 13,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "cords": {
+        "x": 304,
+        "y": 386
+      },
+      "connected_nodes": [
+        {
+          "connection": 166,
+          "distance": 24,
+          "width": 4
+        },
+        {
+          "connection": 161,
+          "distance": 25,
+          "width": 5
+        },
+        {
+          "connection": 157,
+          "distance": 25,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "cords": {
+        "x": 188,
+        "y": 388
+      },
+      "connected_nodes": [
+        {
+          "connection": 160,
+          "distance": 1,
+          "width": 5
+        },
+        {
+          "connection": 176,
+          "distance": 29,
+          "width": 4
+        },
+        {
+          "connection": 149,
+          "distance": 37,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "cords": {
+        "x": 189,
+        "y": 389
+      },
+      "connected_nodes": [
+        {
+          "connection": 159,
+          "distance": 1,
+          "width": 4
+        },
+        {
+          "connection": 176,
+          "distance": 27,
+          "width": 4
+        },
+        {
+          "connection": 149,
+          "distance": 39,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "cords": {
+        "x": 280,
+        "y": 391
+      },
+      "connected_nodes": [
+        {
+          "connection": 158,
+          "distance": 25,
+          "width": 6
+        },
+        {
+          "connection": 168,
+          "distance": 30,
+          "width": 4
+        },
+        {
+          "connection": 165,
+          "distance": 32,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "cords": {
+        "x": 382,
+        "y": 400
+      },
+      "connected_nodes": [
+        {
+          "connection": 163,
+          "distance": 1,
+          "width": 4
+        },
+        {
+          "connection": 170,
+          "distance": 19,
+          "width": 6
+        },
+        {
+          "connection": 171,
+          "distance": 28,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "cords": {
+        "x": 381,
+        "y": 401
+      },
+      "connected_nodes": [
+        {
+          "connection": 162,
+          "distance": 1,
+          "width": 4
+        },
+        {
+          "connection": 170,
+          "distance": 18,
+          "width": 3
+        },
+        {
+          "connection": 171,
+          "distance": 27,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "cords": {
+        "x": 242,
+        "y": 405
+      },
+      "connected_nodes": [
+        {
+          "connection": 169,
+          "distance": 9,
+          "width": 6
+        },
+        {
+          "connection": 165,
+          "distance": 9,
+          "width": 4
+        },
+        {
+          "connection": 175,
+          "distance": 12,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "cords": {
+        "x": 251,
+        "y": 405
+      },
+      "connected_nodes": [
+        {
+          "connection": 168,
+          "distance": 6,
+          "width": 6
+        },
+        {
+          "connection": 164,
+          "distance": 9,
+          "width": 4
+        },
+        {
+          "connection": 172,
+          "distance": 9,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "cords": {
+        "x": 318,
+        "y": 406
+      },
+      "connected_nodes": [
+        {
+          "connection": 183,
+          "distance": 24,
+          "width": 4
+        },
+        {
+          "connection": 158,
+          "distance": 24,
+          "width": 4
+        },
+        {
+          "connection": 182,
+          "distance": 25,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "cords": {
+        "x": 423,
+        "y": 406
+      },
+      "connected_nodes": [
+        {
+          "connection": 162,
+          "distance": 41,
+          "width": 5
+        },
+        {
+          "connection": 163,
+          "distance": 42,
+          "width": 3
+        },
+        {
+          "connection": 152,
+          "distance": 43,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "cords": {
+        "x": 256,
+        "y": 409
+      },
+      "connected_nodes": [
+        {
+          "connection": 172,
+          "distance": 4,
+          "width": 6
+        },
+        {
+          "connection": 165,
+          "distance": 6,
+          "width": 6
+        },
+        {
+          "connection": 164,
+          "distance": 15,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "cords": {
+        "x": 237,
+        "y": 412
+      },
+      "connected_nodes": [
+        {
+          "connection": 175,
+          "distance": 4,
+          "width": 3
+        },
+        {
+          "connection": 174,
+          "distance": 7,
+          "width": 3
+        },
+        {
+          "connection": 164,
+          "distance": 9,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "cords": {
+        "x": 366,
+        "y": 411
+      },
+      "connected_nodes": [
+        {
+          "connection": 171,
+          "distance": 10,
+          "width": 4
+        },
+        {
+          "connection": 163,
+          "distance": 18,
+          "width": 6
+        },
+        {
+          "connection": 162,
+          "distance": 19,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "cords": {
+        "x": 356,
+        "y": 411
+      },
+      "connected_nodes": [
+        {
+          "connection": 170,
+          "distance": 10,
+          "width": 5
+        },
+        {
+          "connection": 163,
+          "distance": 27,
+          "width": 4
+        },
+        {
+          "connection": 162,
+          "distance": 28,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "cords": {
+        "x": 256,
+        "y": 413
+      },
+      "connected_nodes": [
+        {
+          "connection": 168,
+          "distance": 4,
+          "width": 5
+        },
+        {
+          "connection": 165,
+          "distance": 9,
+          "width": 3
+        },
+        {
+          "connection": 180,
+          "distance": 14,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "cords": {
+        "x": 124,
+        "y": 414
+      },
+      "connected_nodes": [
+        {
+          "connection": 177,
+          "distance": 7,
+          "width": 5
+        },
+        {
+          "connection": 154,
+          "distance": 46,
+          "width": 6
+        },
+        {
+          "connection": 155,
+          "distance": 51,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "cords": {
+        "x": 231,
+        "y": 415
+      },
+      "connected_nodes": [
+        {
+          "connection": 175,
+          "distance": 4,
+          "width": 4
+        },
+        {
+          "connection": 169,
+          "distance": 7,
+          "width": 4
+        },
+        {
+          "connection": 178,
+          "distance": 9,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "cords": {
+        "x": 235,
+        "y": 415
+      },
+      "connected_nodes": [
+        {
+          "connection": 169,
+          "distance": 4,
+          "width": 6
+        },
+        {
+          "connection": 174,
+          "distance": 4,
+          "width": 6
+        },
+        {
+          "connection": 178,
+          "distance": 7,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "cords": {
+        "x": 194,
+        "y": 416
+      },
+      "connected_nodes": [
+        {
+          "connection": 160,
+          "distance": 27,
+          "width": 3
+        },
+        {
+          "connection": 159,
+          "distance": 29,
+          "width": 3
+        },
+        {
+          "connection": 174,
+          "distance": 37,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "cords": {
+        "x": 128,
+        "y": 420
+      },
+      "connected_nodes": [
+        {
+          "connection": 173,
+          "distance": 7,
+          "width": 6
+        },
+        {
+          "connection": 154,
+          "distance": 51,
+          "width": 4
+        },
+        {
+          "connection": 155,
+          "distance": 55,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "cords": {
+        "x": 238,
+        "y": 421
+      },
+      "connected_nodes": [
+        {
+          "connection": 175,
+          "distance": 7,
+          "width": 3
+        },
+        {
+          "connection": 169,
+          "distance": 9,
+          "width": 6
+        },
+        {
+          "connection": 174,
+          "distance": 9,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "cords": {
+        "x": 246,
+        "y": 426
+      },
+      "connected_nodes": [
+        {
+          "connection": 181,
+          "distance": 5,
+          "width": 4
+        },
+        {
+          "connection": 180,
+          "distance": 7,
+          "width": 4
+        },
+        {
+          "connection": 185,
+          "distance": 9,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "cords": {
+        "x": 253,
+        "y": 427
+      },
+      "connected_nodes": [
+        {
+          "connection": 181,
+          "distance": 4,
+          "width": 6
+        },
+        {
+          "connection": 185,
+          "distance": 5,
+          "width": 3
+        },
+        {
+          "connection": 179,
+          "distance": 7,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "cords": {
+        "x": 250,
+        "y": 429
+      },
+      "connected_nodes": [
+        {
+          "connection": 180,
+          "distance": 4,
+          "width": 6
+        },
+        {
+          "connection": 185,
+          "distance": 4,
+          "width": 3
+        },
+        {
+          "connection": 179,
+          "distance": 5,
+          "width": 4
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "cords": {
+        "x": 329,
+        "y": 429
+      },
+      "connected_nodes": [
+        {
+          "connection": 183,
+          "distance": 4,
+          "width": 6
+        },
+        {
+          "connection": 166,
+          "distance": 25,
+          "width": 4
+        },
+        {
+          "connection": 171,
+          "distance": 32,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "cords": {
+        "x": 325,
+        "y": 429
+      },
+      "connected_nodes": [
+        {
+          "connection": 182,
+          "distance": 4,
+          "width": 4
+        },
+        {
+          "connection": 166,
+          "distance": 24,
+          "width": 6
+        },
+        {
+          "connection": 171,
+          "distance": 36,
+          "width": 3
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "cords": {
+        "x": 234,
+        "y": 431
+      },
+      "connected_nodes": [
+        {
+          "connection": 178,
+          "distance": 11,
+          "width": 4
+        },
+        {
+          "connection": 179,
+          "distance": 13,
+          "width": 6
+        },
+        {
+          "connection": 175,
+          "distance": 16,
+          "width": 6
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "cords": {
+        "x": 253,
+        "y": 432
+      },
+      "connected_nodes": [
+        {
+          "connection": 181,
+          "distance": 4,
+          "width": 5
+        },
+        {
+          "connection": 180,
+          "distance": 5,
+          "width": 4
+        },
+        {
+          "connection": 179,
+          "distance": 9,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "cords": {
+        "x": 251,
+        "y": 444
+      },
+      "connected_nodes": [
+        {
+          "connection": 185,
+          "distance": 12,
+          "width": 5
+        },
+        {
+          "connection": 181,
+          "distance": 15,
+          "width": 3
+        },
+        {
+          "connection": 180,
+          "distance": 17,
+          "width": 5
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "cords": {
+        "x": 342,
+        "y": 476
+      },
+      "connected_nodes": [
+        {
+          "connection": 182,
+          "distance": 49,
+          "width": 4
+        },
+        {
+          "connection": 183,
+          "distance": 50,
+          "width": 3
+        },
+        {
+          "connection": 171,
+          "distance": 66,
+          "width": 6
+        }
+      ]
+    }
+  ]
+}
